@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Huber Webdesign – Websites, die funktionieren</title>
+  <meta name="description" content="Huber Webdesign: moderne, schnelle und klare Websites für kleine Unternehmen, Selbstständige und Vereine.">
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --text: #1d1d1b;
+      --muted: #5c5c57;
+      --accent: #1f5f8b;
+      --line: #e4e2db;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 28px 0; border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
+    .logo span { color: var(--accent); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 0.95rem; }
+    nav a:hover { color: var(--accent); }
+    .hero { padding: 96px 0 80px; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; letter-spacing: -0.02em; max-width: 14em; }
+    .hero p { margin-top: 20px; font-size: 1.15rem; color: var(--muted); max-width: 34em; }
+    .btn {
+      display: inline-block; margin-top: 32px; padding: 12px 24px;
+      background: var(--accent); color: #fff; text-decoration: none;
+      border-radius: 6px; font-weight: 600;
+    }
+    .btn:hover { opacity: 0.9; }
+    section { padding: 64px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 1.6rem; letter-spacing: -0.01em; margin-bottom: 32px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; }
+    .card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); }
+    .contact p { color: var(--muted); max-width: 34em; }
+    footer { padding: 32px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo">Huber <span>Webdesign</span></div>
+      <nav>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <h1>Websites, die gut aussehen und einfach funktionieren.</h1>
+      <p>Ich gestalte und entwickle moderne Websites für kleine Unternehmen, Selbstständige und Vereine – schnell, übersichtlich und auf jedem Gerät gut lesbar.</p>
+      <a class="btn" href="#kontakt">Projekt anfragen</a>
+    </div>
+
+    <section id="leistungen">
+      <div class="wrap">
+        <h2>Leistungen</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Webdesign</h3>
+            <p>Ein klares, individuelles Design, das zu Ihnen und Ihren Kunden passt.</p>
+          </div>
+          <div class="card">
+            <h3>Entwicklung</h3>
+            <p>Schnelle, responsive Websites – optimiert für Smartphone, Tablet und Desktop.</p>
+          </div>
+          <div class="card">
+            <h3>Betreuung</h3>
+            <p>Domain, Hosting, Updates und Änderungen – alles aus einer Hand.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="contact">
+      <div class="wrap">
+        <h2>Kontakt</h2>
+        <p>Sie haben ein Projekt im Kopf? Schreiben Sie mir – ich melde mich so schnell wie möglich.</p>
+        <!-- TODO: E-Mail-Adresse eintragen, z. B. <a class="btn" href="mailto:office@huber-webdesign.com">E-Mail schreiben</a> -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Huber Webdesign</div>
+  </footer>
+</body>
+</html>
