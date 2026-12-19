@@ -4,7 +4,8 @@
 // Aufruf im Projektordner:  node generator/build.mjs
 // Keine Zusatzpakete nötig – nur Node.js.
 // =========================================================
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE, SERVICES, FAQ_HOME } from './data.mjs';
@@ -16,6 +17,9 @@ const attr = s => String(s).replace(/&(?!(?:amp|quot|lt|gt|#\d+);)/g, '&amp;').r
 const soft = t => t.replace('Suchmaschinenoptimierung', 'Suchmaschinen&shy;optimierung').replace('Suchmaschinen (GEO)', 'Such&shy;maschinen (GEO)');
 const BIZ_ID = `${SITE.url}/#business`;
 const PERSON_ID = `${SITE.url}/#person`;
+// Versionsnummer aus dem Dateiinhalt: ändert sich CSS/JS, laden Browser automatisch die neue Datei
+const ver = f => createHash('sha256').update(readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', 'site', f))).digest('hex').slice(0, 8);
+const CSS_V = ver('assets/css/style.css'), JS_V = ver('assets/js/main.js');
 
 // ---------- Icons (eigene, schlichte Linien-Icons) ----------
 const SPRITE = `<svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -105,7 +109,7 @@ const businessSchema = {
     itemListElement: SERVICES.map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', '@id': `${SITE.url}/leistungen/${s.slug}/#service`, name: s.name, url: `${SITE.url}/leistungen/${s.slug}/` } })),
   },
 };
-const personSchema = { '@type': 'Person', '@id': PERSON_ID, name: SITE.owner, givenName: 'Christoph', familyName: 'Huber', jobTitle: SITE.role, worksFor: { '@id': BIZ_ID }, url: `${SITE.url}/ueber-mich/`, email: SITE.email, telephone: SITE.phone.replace(/\s/g, ''), address: { '@type': 'PostalAddress', addressLocality: SITE.city, addressRegion: SITE.region, addressCountry: SITE.country } };
+const personSchema = { '@type': 'Person', '@id': PERSON_ID, name: SITE.owner, image: `${SITE.url}/assets/img/christoph-huber-1200.webp`, givenName: 'Christoph', familyName: 'Huber', jobTitle: SITE.role, worksFor: { '@id': BIZ_ID }, url: `${SITE.url}/ueber-mich/`, email: SITE.email, telephone: SITE.phone.replace(/\s/g, ''), address: { '@type': 'PostalAddress', addressLocality: SITE.city, addressRegion: SITE.region, addressCountry: SITE.country } };
 const websiteSchema = { '@type': 'WebSite', '@id': `${SITE.url}/#website`, url: `${SITE.url}/`, name: SITE.name, inLanguage: 'de-AT', publisher: { '@id': BIZ_ID } };
 const faqSchema = items => ({ '@type': 'FAQPage', mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 const crumbSchema = crumbs => ({ '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE.url}${href}` })) });
@@ -259,7 +263,7 @@ ${noindex ? '<meta name="robots" content="noindex, follow">' : `<link rel="canon
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=${CSS_V}">
 <script type="application/ld+json">${JSON.stringify(graph)}</script>
 </head>
 <body id="top">
@@ -270,7 +274,7 @@ ${header(path)}
 ${body}
 </main>
 ${footer()}
-<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/main.js?v=${JS_V}" defer></script>
 </body>
 </html>
 `;
@@ -295,22 +299,21 @@ pages.push({
         <a class="button button-primary" href="/kontakt/">Kostenloses Erstgespräch ${icon('arrow')}</a>
         <a class="button button-outline" href="#leistungen">Leistungen ansehen ${icon('down')}</a>
       </div>
-      <div class="hero-meta"><span class="avatar" aria-hidden="true">CH</span><span><strong>Christoph Huber</strong>Dein persönlicher Ansprechpartner in Breitenbach am Inn</span></div>
+      <div class="hero-meta"><span><strong>Christoph Huber</strong>Dein persönlicher Ansprechpartner in Breitenbach am Inn</span></div>
     </div>
-    <div class="hero-visual" role="img" aria-label="Gestaltungskonzept einer modernen Website auf Desktop und Smartphone">
+    <figure class="hero-visual">
       <div aria-hidden="true" class="visual-grid"></div>
-      <div aria-hidden="true" class="window">
-        <div class="window-bar"><i></i><i></i><i></i><b>Website-Konzept</b></div>
-        <div class="mock-site">
-          <div class="mock-nav"><strong>form &amp; field.</strong><span>Studio &nbsp; Work &nbsp; Contact</span></div>
-          <div class="mock-content"><small>Design studio</small><div class="mock-title">Shape your<br>tomorrow.</div><p>Spaces, ideas and objects with a new perspective.</p><span class="mock-cta">Explore our work ↗</span></div>
-          <div class="mock-sculpture"></div>
-        </div>
-        <div class="mock-strip"><span>01 &nbsp; Strategy</span><span>02 &nbsp; Concept</span><span>03 &nbsp; Design</span></div>
+      <span class="demo-badge">Fiktive Designbeispiele</span>
+      <div class="demo demo-main">
+        <img src="/assets/img/mockup-tischlerei-800.webp" srcset="/assets/img/mockup-tischlerei-480.webp 480w, /assets/img/mockup-tischlerei-800.webp 800w, /assets/img/mockup-tischlerei-1200.webp 1200w" sizes="(max-width: 980px) 88vw, 46vw" width="1200" height="800" fetchpriority="high" decoding="async" alt="Fiktives Designbeispiel: Website der „Tischlerei Muster“ auf einem Laptop – Überschrift „Möbel nach Maß aus dem Unterinntal“, Küche aus Holz mit Blick auf die Tiroler Berge.">
+        <span class="demo-tag"><b>Tischlerei Muster</b>Möbel nach Maß aus dem Tiroler Unterinntal</span>
       </div>
-      <div aria-hidden="true" class="phone"><div class="phone-logo">form &amp; field.</div><div class="phone-title">Shape your<br>tomorrow.</div><span class="mock-cta">Explore ↗</span><div class="mock-sculpture"></div></div>
-      <div aria-hidden="true" class="visual-label">Responsive Website-Konzept</div>
-    </div>
+      <div class="demo demo-second">
+        <img src="/assets/img/mockup-metalltechnik-800.webp" srcset="/assets/img/mockup-metalltechnik-480.webp 480w, /assets/img/mockup-metalltechnik-800.webp 800w" sizes="(max-width: 980px) 60vw, 30vw" width="1200" height="800" decoding="async" alt="Fiktives Designbeispiel: Website der „Metalltechnik Muster“ auf einem Laptop – Überschrift „Metalllösungen nach Maß“, Balkongeländer aus Stahl vor Bergkulisse.">
+        <span class="demo-tag"><b>Metalltechnik Muster</b>Metalllösungen nach Maß</span>
+      </div>
+      <figcaption class="visual-label">Konzepte für Tiroler Handwerk · keine Kundenprojekte</figcaption>
+    </figure>
   </div>
   <div class="container hero-foot"><strong>Durchdacht bis ins Detail.</strong><ul><li>Individuelles Design</li><li>Mobil optimiert</li><li>Google- &amp; KI-ready</li><li>Persönlich aus Tirol</li></ul></div>
 </section>
@@ -439,8 +442,7 @@ pages.push({
   schema: [crumbSchema([['Startseite', '/'], ['Über mich', '/ueber-mich/']]), personSchema, { '@type': 'AboutPage', url: `${SITE.url}/ueber-mich/`, mainEntity: { '@id': PERSON_ID }, inLanguage: 'de-AT' }],
   body: `${pageHero({ crumbs: [['Startseite', '/'], ['Über mich', '/ueber-mich/']], eyebrow: 'Über mich', h1: 'Hallo, ich bin<br><em>Christoph.</em>', lead: 'Gründer von Huber Webdesign in Breitenbach am Inn. Ich gestalte Websites für Betriebe, die online genauso überzeugen wollen wie im echten Leben.' })}
 <section class="section"><div class="container about-grid">
-  <!-- TODO: Portrait-Foto einsetzen (z. B. /assets/img/christoph-huber.webp, ca. 800 × 1000 px) -->
-  <div class="portrait reveal" role="img" aria-label="Platzhalter für ein Portrait von Christoph Huber"><span aria-hidden="true">CH</span><small>Foto folgt</small></div>
+  <figure class="portrait reveal"><img src="/assets/img/christoph-huber-800.webp" srcset="/assets/img/christoph-huber-480.webp 480w, /assets/img/christoph-huber-800.webp 800w, /assets/img/christoph-huber-1200.webp 1200w" sizes="(max-width: 860px) 92vw, 45vw" width="1200" height="800" decoding="async" alt="Christoph Huber im Gespräch an einem Holztisch: Er zeigt mit einem Stift auf einen Laptop mit der Website von Huber Webdesign, ihm gegenüber sitzt eine weitere Person."><figcaption>Christoph Huber · Huber Webdesign</figcaption></figure>
   <div class="about-text reveal">
     <div class="eyebrow" style="margin-bottom:22px">Warum Huber Webdesign</div>
     <p>Viele kleine Betriebe in Tirol leisten großartige Arbeit – aber ihre Website zeigt das nicht. Sie ist veraltet, am Handy kaum lesbar oder wird bei Google nicht gefunden. Genau das möchte ich ändern.</p>

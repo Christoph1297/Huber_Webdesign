@@ -503,3 +503,40 @@ h1, h2, h3 { -webkit-hyphens: auto; hyphens: auto; overflow-wrap: break-word; }
   .service-row { grid-template-columns: minmax(0, 1fr) 54px; }
   .service-row h3 { font-size: clamp(24px, 7vw, 34px); }
 }
+
+/* ==========================================================================
+   16. Fotos: Porträt & fiktive Designbeispiele im Hero
+   ========================================================================== */
+figure.hero-visual { margin: 0; }
+.demo { position: absolute; margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid #ffffff2e; background: #1b211a; box-shadow: 0 30px 70px #000a; transition: transform .5s var(--ease, ease); }
+.demo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.demo-main { top: 9%; left: 0; width: 88%; transform: rotate(-2.5deg); z-index: 1; }
+.demo-second { right: 0; bottom: 10%; width: 60%; transform: rotate(3deg); z-index: 2; border-color: #c9fc6755; }
+.demo-tag { position: absolute; left: 10px; bottom: 10px; max-width: calc(100% - 20px); padding: 7px 11px; border-radius: 9px; background: #0d110ddd; backdrop-filter: blur(6px); color: #c6cec2; font-size: 11px; line-height: 1.35; }
+.demo-tag b { display: block; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: -.01em; }
+.demo-second .demo-tag b { color: var(--green); }
+.demo-main .demo-tag { max-width: 40%; }
+.demo-badge { position: absolute; z-index: 3; top: 2%; right: 2%; padding: 7px 13px; border-radius: 999px; background: var(--green); color: #10150f; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; box-shadow: 0 10px 30px #0006; }
+figure.hero-visual .visual-label { right: 0; line-height: 1.4; }
+@media (hover: hover) {
+  .demo-main:hover { transform: rotate(-1deg) translateY(-4px); }
+  .demo-second:hover { transform: rotate(1deg) translateY(-4px); }
+}
+@media (max-width: 560px) {
+  .demo { border-radius: 11px; }
+  .demo-main { top: 12%; width: 92%; }
+  .demo-second { width: 64%; bottom: 13%; }
+  .demo-tag { left: 7px; bottom: 7px; padding: 5px 8px; font-size: 9px; }
+  .demo-main .demo-tag { max-width: 44%; }
+  .demo-tag b { font-size: 10px; }
+  .demo-tag { font-size: 0; }
+  .demo-tag b, .demo-second .demo-tag b { font-size: 10px; }
+  .demo-badge { font-size: 9px; padding: 6px 10px; top: 0; }
+  figure.hero-visual .visual-label { font-size: 9px; letter-spacing: .06em; }
+}
+
+/* Porträt auf der Über-mich-Seite */
+figure.portrait { margin: 0; display: block; aspect-ratio: 3 / 2; align-self: center; background: #1b211a; border: 1px solid #ffffff1f; }
+figure.portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+figure.portrait figcaption { position: absolute; left: 14px; bottom: 14px; padding: 7px 12px; border-radius: 999px; background: #0d110dcc; backdrop-filter: blur(6px); color: #dfe6da; font-size: 12px; }
+figure.portrait figcaption::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--green); margin-right: 8px; vertical-align: 1px; }
