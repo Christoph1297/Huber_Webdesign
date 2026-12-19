@@ -1,0 +1,28 @@
+# Huber Webdesign
+
+> Huber Webdesign ist ein Webdesign-Unternehmen von Christoph Huber mit Sitz in 6252 Breitenbach am Inn, Tirol, Österreich. Es erstellt individuelle, schnelle und mobil optimierte Websites für kleine und mittelständische Unternehmen, Handwerksbetriebe und Dienstleister in Tirol und ganz Österreich – inklusive SEO, GEO (Optimierung für KI-Suchmaschinen) und Website-Betreuung.
+
+## Fakten
+- Inhaber: Christoph Huber (Gründer & Webdesigner)
+- Standort: 6252 Breitenbach am Inn, Bezirk Kufstein, Tirol, Österreich
+- Einzugsgebiet: Tirol (u. a. Bezirk Kufstein, Bezirk Schwaz, Innsbruck) und ganz Österreich (per Telefon/Videocall)
+- Zielgruppe: KMU, Handwerksbetriebe, Dienstleister, Selbstständige
+- Telefon: +43 650 2701677
+- E-Mail: office@huber-webdesign.com
+- Sprache: Deutsch
+- Erstgespräch: kostenlos und unverbindlich; Preise nach individuellem Angebot
+
+## Leistungen
+- [Professionelles Webdesign](https://huber-webdesign.com/leistungen/webdesign/): Eine individuelle Website, die zu deinem Betrieb passt – klar aufgebaut, schnell und auf jedem Gerät gut bedienbar.
+- [Modernisierung alter Websites](https://huber-webdesign.com/leistungen/website-relaunch/): Deine Website ist in die Jahre gekommen? Ich bringe Design, Technik und Inhalte auf den aktuellen Stand – ohne dass Bestehendes verloren geht.
+- [Suchmaschinenoptimierung (SEO)](https://huber-webdesign.com/leistungen/seo/): Damit dich Kunden in Tirol finden, wenn sie nach deinen Leistungen suchen – mit sauberer Technik, klaren Inhalten und lokaler Optimierung.
+- [Optimierung für KI-Suchmaschinen (GEO)](https://huber-webdesign.com/leistungen/geo-ki-suche/): Immer mehr Menschen fragen ChatGPT, Gemini oder Perplexity statt Google. Ich mache deine Website so, dass KI-Systeme sie verstehen und empfehlen können.
+- [Website-Betreuung](https://huber-webdesign.com/leistungen/website-betreuung/): Updates, Sicherheit, kleine Änderungen und ein persönlicher Ansprechpartner – damit deine Website auch nach dem Start zuverlässig läuft.
+
+## Seiten
+- [Startseite](https://huber-webdesign.com/)
+- [Leistungen](https://huber-webdesign.com/leistungen/)
+- [Referenzen](https://huber-webdesign.com/referenzen/): derzeit freie Konzeptstudien, klar als solche gekennzeichnet
+- [Über mich](https://huber-webdesign.com/ueber-mich/)
+- [Kontakt](https://huber-webdesign.com/kontakt/)
+- [Impressum](https://huber-webdesign.com/impressum/)
