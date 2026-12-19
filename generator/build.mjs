@@ -483,20 +483,15 @@ pages.push({
   schema: [crumbSchema([['Startseite', '/'], ['Impressum', '/impressum/']])],
   body: `${pageHero({ crumbs: [['Startseite', '/'], ['Impressum', '/impressum/']], eyebrow: 'Rechtliches', h1: 'Impressum', actions: false })}
 <section class="section"><div class="container"><div class="prose legal">
-  <p class="note">Entwurf: Gelb markierte Angaben müssen vor der Veröffentlichung ergänzt bzw. geprüft werden (z. B. anhand deines Gewerbescheins / WKO-Firmen-A-Z).</p>
   <h2>Informationen gemäß § 5 E-Commerce-Gesetz und § 25 Mediengesetz</h2>
   <p><strong>Huber Webdesign</strong><br>Inhaber: Christoph Huber (Einzelunternehmen)<br>${SITE.street || ph('Straße und Hausnummer – BITTE ERGÄNZEN')}<br>${SITE.zip} ${SITE.city}<br>Österreich</p>
   <p>Telefon: <a href="${SITE.phoneHref}">${SITE.phone}</a><br>E-Mail: <a href="mailto:${SITE.email}">${SITE.email}</a><br>Web: <a href="/">huber-webdesign.com</a></p>
   <h3>Unternehmensangaben</h3>
   <ul>
-    <li>Unternehmensgegenstand: ${ph('z. B. „Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik“ – laut Gewerbeschein BITTE PRÜFEN')}</li>
-    <li>UID-Nummer: ${ph('ATU… – falls vorhanden, sonst Zeile löschen')}</li>
-    <li>Gewerbebehörde: ${ph('Bezirkshauptmannschaft Kufstein – BITTE PRÜFEN')}</li>
-    <li>Mitgliedschaft: ${ph('Wirtschaftskammer Tirol, Fachgruppe Unternehmensberatung, Buchhaltung und Informationstechnologie (UBIT) – BITTE PRÜFEN')}</li>
-    <li>Anwendbare Rechtsvorschriften: Gewerbeordnung, abrufbar unter <a href="https://www.ris.bka.gv.at" rel="noopener">www.ris.bka.gv.at</a></li>
+    <li>Unternehmensgegenstand: Gestaltung, Erstellung und Betreuung von Websites</li>
   </ul>
   <h3>Offenlegung gemäß § 25 Mediengesetz</h3>
-  <p>Medieninhaber: Christoph Huber, ${SITE.zip} ${SITE.city}<br>Grundlegende Richtung: Information über die Leistungen von Huber Webdesign (Webdesign, Website-Relaunch, SEO, GEO und Website-Betreuung).</p>
+  <p>Medieninhaber: Christoph Huber, ${SITE.street}, ${SITE.zip} ${SITE.city}<br>Grundlegende Richtung: Information über die Leistungen von Huber Webdesign (Webdesign, Website-Relaunch, SEO, GEO und Website-Betreuung).</p>
   <h3>Haftung für Inhalte und Links</h3>
   <p>Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität kann jedoch keine Gewähr übernommen werden. Für Inhalte externer Links sind ausschließlich deren Betreiber verantwortlich.</p>
   <h3>Urheberrecht</h3>
@@ -512,17 +507,16 @@ pages.push({
   schema: [crumbSchema([['Startseite', '/'], ['Datenschutz', '/datenschutz/']])],
   body: `${pageHero({ crumbs: [['Startseite', '/'], ['Datenschutz', '/datenschutz/']], eyebrow: 'Rechtliches', h1: 'Datenschutz&shy;erklärung', actions: false })}
 <section class="section"><div class="container"><div class="prose legal">
-  <p class="note">Entwurf, abgestimmt auf die tatsächliche Technik dieser Website (statisches Hosting bei Cloudflare, keine Cookies, kein Tracking, Kontakt per E-Mail/Telefon). Bitte vor Veröffentlichung rechtlich prüfen lassen und gelb markierte Angaben ergänzen.</p>
   <h2>1. Verantwortlicher</h2>
   <p>Christoph Huber, Huber Webdesign<br>${SITE.street || ph('Straße und Hausnummer – BITTE ERGÄNZEN')}, ${SITE.zip} ${SITE.city}, Österreich<br>E-Mail: <a href="mailto:${SITE.email}">${SITE.email}</a> · Telefon: <a href="${SITE.phoneHref}">${SITE.phone}</a></p>
   <h2>2. Grundsätzliches</h2>
   <p>Der Schutz deiner Daten ist mir wichtig. Diese Website ist bewusst schlank gebaut: <strong>Es werden keine Cookies gesetzt, keine Analyse- oder Tracking-Werkzeuge eingesetzt und keine Inhalte von Drittanbietern (z. B. Google Fonts, YouTube, Google Maps) geladen.</strong> Die Schrift ist direkt auf diesem Server gespeichert.</p>
   <h2>3. Hosting und Server-Logfiles</h2>
   <p>Diese Website wird über Cloudflare bereitgestellt (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA). Beim Aufruf der Website verarbeitet Cloudflare technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser-Typ und Betriebssystem, um die Website auszuliefern und vor Angriffen zu schützen.</p>
-  <p>Rechtsgrundlage ist mein berechtigtes Interesse an einer sicheren und stabilen Bereitstellung der Website (Art. 6 Abs. 1 lit. f DSGVO). Cloudflare ist unter dem EU-US Data Privacy Framework zertifiziert; zusätzlich besteht ein Auftragsverarbeitungsvertrag ${ph('– BITTE PRÜFEN, ob im Cloudflare-Konto akzeptiert')}. Weitere Informationen: <a href="https://www.cloudflare.com/de-de/privacypolicy/" rel="noopener">Datenschutzerklärung von Cloudflare</a>.</p>
+  <p>Rechtsgrundlage ist mein berechtigtes Interesse an einer sicheren und stabilen Bereitstellung der Website (Art. 6 Abs. 1 lit. f DSGVO). Cloudflare ist unter dem EU-US Data Privacy Framework zertifiziert; zusätzlich besteht ein Auftragsverarbeitungsvertrag (Data Processing Addendum), der Bestandteil der Nutzungsbedingungen von Cloudflare ist. Weitere Informationen: <a href="https://www.cloudflare.com/de-de/privacypolicy/" rel="noopener">Datenschutzerklärung von Cloudflare</a>.</p>
   <h2>4. Kontaktaufnahme</h2>
   <p>Wenn du mich per E-Mail, Telefon oder über das Kontaktformular kontaktierst, werden deine Angaben (z. B. Name, E-Mail-Adresse, Telefonnummer, Nachricht) zur Bearbeitung deiner Anfrage und für mögliche Anschlussfragen verarbeitet.</p>
-  <p>Das Kontaktformular sendet <strong>keine Daten an diese Website</strong>: Es öffnet lediglich dein eigenes E-Mail-Programm mit einer vorbereiteten Nachricht, die du selbst abschickst. Die E-Mail wird über meinen E-Mail-Anbieter ${ph('Name des E-Mail-Anbieters – BITTE ERGÄNZEN')} empfangen.</p>
+  <p>Das Kontaktformular sendet <strong>keine Daten an diese Website</strong>: Es öffnet lediglich dein eigenes E-Mail-Programm mit einer vorbereiteten Nachricht, die du selbst abschickst. E-Mails an ${SITE.email} werden über den Dienst Cloudflare Email Routing empfangen und an mein E-Mail-Postfach bei GMX (1&amp;1 Mail &amp; Media GmbH, Deutschland) weitergeleitet und dort gespeichert.</p>
   <p>Rechtsgrundlage ist die Durchführung vorvertraglicher Maßnahmen (Art. 6 Abs. 1 lit. b DSGVO) bzw. mein berechtigtes Interesse an der Beantwortung deiner Anfrage (Art. 6 Abs. 1 lit. f DSGVO). Die Daten werden gelöscht, sobald sie nicht mehr erforderlich sind, sofern keine gesetzlichen Aufbewahrungspflichten (z. B. nach der Bundesabgabenordnung) bestehen.</p>
   <h2>5. Links zu anderen Websites</h2>
   <p>Diese Website enthält einzelne Links zu externen Websites. Erst wenn du einen solchen Link anklickst, werden Daten an den jeweiligen Anbieter übertragen.</p>
