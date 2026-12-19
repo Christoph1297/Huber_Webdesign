@@ -8,7 +8,7 @@ export const SITE = {
   name: 'Huber Webdesign',
   owner: 'Christoph Huber',
   role: 'Gründer & Webdesigner',
-  street: '', // TODO: Straße + Hausnummer ergänzen (für Impressum & Google)
+  street: 'Berg 20',
   zip: '6252',
   city: 'Breitenbach am Inn',
   region: 'Tirol',
