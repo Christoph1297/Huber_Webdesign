@@ -10,6 +10,7 @@
 | Design (Farben, Abstände, Schrift) | `site/assets/css/style.css` |
 | Menü, Formular, Animationen | `site/assets/js/main.js` |
 | Logo, Favicon, WhatsApp-Vorschaubild | `generator/make-images.mjs` → `site/assets/img/` |
+| Porträtfoto & Hero-Mockups (WebP) | Originale in `generator/quellbilder/`, umgerechnet mit `node generator/make-photos.mjs` → `site/assets/img/` |
 | Cloudflare-Workers-Einstellungen | `wrangler.jsonc`, `site/_headers`, `site/_redirects` |
 
 ## Text ändern
@@ -22,6 +23,14 @@ node generator/build.mjs
 ```
 
 3. Die HTML-Dateien in `site/` werden neu erzeugt (bitte dort nicht direkt bearbeiten, sonst wird es überschrieben).
+
+## Fotos austauschen
+
+1. Neues Bild mit **gleichem Dateinamen** in `generator/quellbilder/` legen (z. B. `christoph-huber.webp`).
+2. `node generator/make-photos.mjs` ausführen – erzeugt alle Größen als WebP.
+3. Danach `node generator/build.mjs` ausführen.
+
+**Wichtig:** Nach jeder Änderung an `style.css` oder `main.js` immer `node generator/build.mjs` ausführen. Der Generator hängt dann eine neue Versionsnummer (`?v=…`) an, damit Besucher sofort das neue Design sehen statt einer alten, zwischengespeicherten Version.
 
 ## Lokale Vorschau
 
