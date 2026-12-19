@@ -1,0 +1,4 @@
+# Weiterleitungen (Cloudflare Workers)
+/index.html  /  301
+/leistungen/geo  /leistungen/geo-ki-suche/  301
+/ueber  /ueber-mich/  301

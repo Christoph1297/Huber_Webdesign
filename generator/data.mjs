@@ -1,0 +1,203 @@
+// =========================================================
+// INHALTE & FIRMENDATEN – hier änderst du Texte und Daten.
+// Danach im Projektordner ausführen:  node generator/build.mjs
+// =========================================================
+
+export const SITE = {
+  url: 'https://huber-webdesign.com',
+  name: 'Huber Webdesign',
+  owner: 'Christoph Huber',
+  role: 'Gründer & Webdesigner',
+  street: '', // TODO: Straße + Hausnummer ergänzen (für Impressum & Google)
+  zip: '6252',
+  city: 'Breitenbach am Inn',
+  region: 'Tirol',
+  country: 'AT',
+  phone: '+43 650 2701677',
+  phoneHref: 'tel:+436502701677',
+  email: 'office@huber-webdesign.com',
+  slogan: 'Websites, die Eindruck machen.',
+  ogImage: '/assets/img/og-image.png',
+};
+
+export const SERVICES = [
+  {
+    slug: 'webdesign',
+    short: 'Webdesign',
+    name: 'Professionelles Webdesign',
+    formValue: 'Neue Website',
+    kicker: 'Neue Website',
+    teaser: 'Eine individuelle Website, die zu deinem Betrieb passt – klar aufgebaut, schnell und auf jedem Gerät gut bedienbar.',
+    title: 'Webdesign in Tirol – individuelle Websites für Betriebe | Huber Webdesign',
+    description: 'Professionelles Webdesign aus Breitenbach am Inn: individuelle, schnelle und mobil optimierte Websites für Handwerk, Dienstleister und KMU in Tirol.',
+    h1: 'Webdesign, das<br>deinen Betrieb <em>zeigt.</em>',
+    lead: 'Keine Baukasten-Vorlage, sondern eine Website, die zu dir, deinen Leistungen und deinen Kunden passt. Gestaltet und umgesetzt von einer Person – vom ersten Gespräch bis zum Go-live.',
+    intro: [
+      'Für viele Kunden ist deine Website der erste Eindruck von deinem Betrieb. Sie entscheidet in wenigen Sekunden, ob jemand anruft – oder zur Konkurrenz weiterklickt.',
+      'Deshalb beginne ich nicht mit Farben, sondern mit Fragen: Wer sind deine Kunden? Was sollen sie auf der Website finden? Und was sollen sie danach tun – anrufen, schreiben oder vorbeikommen? Daraus entsteht eine klare Struktur und ein Design, das deine Stärken sichtbar macht.',
+    ],
+    deliverables: [
+      ['Individuelles Design', 'Gestaltet für deinen Betrieb – keine austauschbare Vorlage.'],
+      ['Mobil optimiert', 'Sauber bedienbar auf Smartphone, Tablet und Computer.'],
+      ['Schnelle Ladezeiten', 'Schlanker Code, optimierte Bilder, keine unnötigen Plugins.'],
+      ['Verständliche Texte', 'Ich unterstütze dich dabei, deine Leistungen klar und überzeugend zu formulieren.'],
+      ['SEO-Grundlage inklusive', 'Seitentitel, Beschreibungen, Struktur und technische Basis für Google.'],
+      ['Impressum & Datenschutz eingebunden', 'Die Seiten werden sauber eingebaut; die Inhalte lieferst du bzw. deine Rechtsberatung.'],
+    ],
+    fit: [
+      ['Handwerksbetriebe', 'Tischler, Installateure, Elektriker, Maler – zeig deine Arbeit und mach die Kontaktaufnahme einfach.'],
+      ['Dienstleister', 'Berater, Therapeuten, Fotografen, Agenturen – ein professioneller Auftritt, der Vertrauen schafft.'],
+      ['Kleine & mittlere Unternehmen', 'Ein Auftritt, der mit deinem Betrieb mitwachsen kann – inklusive eigener Leistungsseiten.'],
+    ],
+    faq: [
+      ['Was kostet eine neue Website?', 'Das hängt vom Umfang ab: Anzahl der Seiten, Funktionen und wie viel Unterstützung du bei Texten und Bildern brauchst. Nach einem kostenlosen Erstgespräch bekommst du ein individuelles, schriftliches Angebot.'],
+      ['Brauche ich eigene Fotos?', 'Echte Fotos von dir, deinem Team und deiner Arbeit wirken immer am glaubwürdigsten. Wenn noch keine da sind, besprechen wir gemeinsam, welche Bilder sinnvoll sind und wie du sie bekommst.'],
+      ['Kann ich die Website später selbst ändern?', 'Ja, das klären wir vorab. Je nach Wunsch bekommst du eine einfache Möglichkeit zur Pflege – oder ich übernehme Änderungen im Rahmen der Website-Betreuung.'],
+    ],
+  },
+  {
+    slug: 'website-relaunch',
+    short: 'Relaunch',
+    name: 'Modernisierung alter Websites',
+    formValue: 'Website-Relaunch',
+    kicker: 'Website-Relaunch',
+    teaser: 'Deine Website ist in die Jahre gekommen? Ich bringe Design, Technik und Inhalte auf den aktuellen Stand – ohne dass Bestehendes verloren geht.',
+    title: 'Website-Relaunch Tirol – alte Website modernisieren | Huber Webdesign',
+    description: 'Alte Website modernisieren: Relaunch mit neuem Design, schneller Technik und sauberer Weiterleitung aller Seiten – für Betriebe in Tirol und ganz Österreich.',
+    h1: 'Aus alt wird<br><em>überzeugend.</em>',
+    lead: 'Eine veraltete Website kostet Vertrauen und Anfragen. Beim Relaunch modernisiere ich Design, Technik und Inhalte – und achte darauf, dass deine bisherigen Google-Platzierungen nicht verloren gehen.',
+    intro: [
+      'Typische Anzeichen für einen Relaunch: Die Seite sieht am Handy schlecht aus, lädt langsam, Inhalte sind veraltet oder du traust dich selbst kaum mehr, den Link weiterzugeben.',
+      'Ich schaue mir zuerst an, was gut funktioniert und was nicht. Bewährte Inhalte bleiben erhalten, alte Adressen werden sauber auf die neuen Seiten weitergeleitet. So startet deine neue Website nicht bei null.',
+    ],
+    deliverables: [
+      ['Bestandsaufnahme', 'Welche Seiten, Inhalte und Suchbegriffe sind heute wichtig?'],
+      ['Neues, zeitgemäßes Design', 'Modern, klar und abgestimmt auf deinen Betrieb.'],
+      ['Saubere Weiterleitungen', 'Alte Links führen automatisch auf die passenden neuen Seiten.'],
+      ['Überarbeitete Texte', 'Kürzer, klarer, verständlicher – mit Blick auf deine Kunden.'],
+      ['Technische Modernisierung', 'Schnell, sicher und mobil optimiert.'],
+      ['Begleiteter Umzug', 'Domain, E-Mail-Einstellungen und Go-live planen wir gemeinsam.'],
+    ],
+    fit: [
+      ['Website älter als 5 Jahre', 'Technik und Design haben sich stark verändert – Besucher merken das sofort.'],
+      ['Schlecht am Smartphone', 'Ein Großteil der Besucher kommt mobil. Hier entscheidet sich der erste Eindruck.'],
+      ['Baukasten an der Grenze', 'Die Seite wirkt austauschbar oder lässt sich nicht so gestalten, wie du es brauchst.'],
+    ],
+    faq: [
+      ['Verliere ich durch einen Relaunch meine Google-Platzierungen?', 'Das Risiko lässt sich deutlich reduzieren: Wichtige Inhalte bleiben erhalten und alle alten Adressen werden per Weiterleitung auf die neuen Seiten geführt. Eine Garantie für Platzierungen kann seriöserweise niemand geben.'],
+      ['Kann meine Domain gleich bleiben?', 'Ja. Deine Domain bleibt deine Domain – wir stellen nur um, wohin sie zeigt.'],
+      ['Ist meine Website während des Relaunchs offline?', 'Nein. Die neue Website wird separat entwickelt und erst nach deiner Freigabe umgestellt.'],
+    ],
+  },
+  {
+    slug: 'seo',
+    short: 'SEO',
+    name: 'Suchmaschinenoptimierung (SEO)',
+    formValue: 'SEO',
+    kicker: 'SEO für Tirol',
+    teaser: 'Damit dich Kunden in Tirol finden, wenn sie nach deinen Leistungen suchen – mit sauberer Technik, klaren Inhalten und lokaler Optimierung.',
+    title: 'SEO Tirol – lokale Suchmaschinenoptimierung für KMU | Huber Webdesign',
+    description: 'Suchmaschinenoptimierung für Betriebe in Tirol: technische SEO, klare Inhalte, lokale Sichtbarkeit und Google-Unternehmensprofil – verständlich erklärt.',
+    h1: 'Gefunden werden.<br><em>In Tirol.</em>',
+    lead: 'Die schönste Website bringt wenig, wenn sie niemand findet. Ich sorge dafür, dass Google versteht, was du anbietest und wo – damit Kunden aus deiner Region bei dir landen.',
+    intro: [
+      'Suchmaschinenoptimierung klingt kompliziert, beruht aber auf wenigen Grundlagen: eine technisch saubere Website, eigene Seiten für deine Leistungen, verständliche Texte und klare Angaben zu deinem Standort.',
+      'Gerade für Handwerksbetriebe und Dienstleister ist lokale Suche entscheidend – also Suchen wie „Tischler Kufstein“ oder „Elektriker Schwaz“. Hier setze ich gezielt an. Ich verspreche keine Platz-1-Rankings, sondern saubere Arbeit, die Sichtbarkeit nachhaltig verbessert.',
+    ],
+    deliverables: [
+      ['Technische SEO', 'Ladezeit, mobile Darstellung, Seitentitel, Canonicals, Sitemap & Co.'],
+      ['Seitenstruktur', 'Eigene Seiten für jede Leistung und eine logische Überschriftenstruktur.'],
+      ['Lokale SEO', 'Ortsbezug in Inhalten und strukturierten Daten, z. B. für Tirol und deinen Bezirk.'],
+      ['Google-Unternehmensprofil', 'Einrichtung bzw. Optimierung deines Eintrags in Google Maps.'],
+      ['Strukturierte Daten', 'Maschinenlesbare Infos zu Firma, Leistungen und Standort (Schema.org).'],
+      ['Verständlicher Bericht', 'Was wurde gemacht, was bringt es – ohne Fachchinesisch.'],
+    ],
+    fit: [
+      ['Kaum Anfragen über Google', 'Deine Website existiert, aber Kunden finden dich nicht darüber.'],
+      ['Regionale Betriebe', 'Du arbeitest in Tirol und willst bei Suchen in deiner Region auftauchen.'],
+      ['Neue Websites', 'Von Anfang an richtig aufgesetzt statt später mühsam nachgebessert.'],
+    ],
+    faq: [
+      ['Wie schnell wirkt SEO?', 'Technische Verbesserungen greifen oft innerhalb einiger Wochen. Bessere Platzierungen bei umkämpften Suchbegriffen brauchen meist mehrere Monate – das hängt stark von Branche und Mitbewerb ab.'],
+      ['Kannst du mir Platz 1 bei Google garantieren?', 'Nein – und das kann seriöserweise niemand. Die Reihenfolge bestimmt Google. Was ich garantieren kann: eine technisch saubere, gut verständliche Website, die die besten Voraussetzungen mitbringt.'],
+      ['Was ist das Google-Unternehmensprofil?', 'Das ist dein kostenloser Eintrag bei Google Maps und in der Google-Suche mit Adresse, Öffnungszeiten, Fotos und Bewertungen. Für lokale Betriebe ist er oft genauso wichtig wie die Website selbst.'],
+    ],
+  },
+  {
+    slug: 'geo-ki-suche',
+    short: 'GEO / KI-Suche',
+    name: 'Optimierung für KI-Suchmaschinen (GEO)',
+    formValue: 'GEO / KI-Suche',
+    kicker: 'GEO – Generative Engine Optimization',
+    teaser: 'Immer mehr Menschen fragen ChatGPT, Gemini oder Perplexity statt Google. Ich mache deine Website so, dass KI-Systeme sie verstehen und empfehlen können.',
+    title: 'GEO – Optimierung für ChatGPT & KI-Suche in Tirol | Huber Webdesign',
+    description: 'Generative Engine Optimization (GEO): So wird deine Website für ChatGPT, Google KI-Übersichten, Perplexity & Co. verständlich – für Betriebe in Tirol und Österreich.',
+    h1: 'Sichtbar, wenn<br>Kunden die <em>KI fragen.</em>',
+    lead: '„Welcher Tischler im Bezirk Kufstein macht Einbauküchen?“ – solche Fragen stellen Menschen heute auch ChatGPT, Gemini oder Perplexity. GEO sorgt dafür, dass deine Website dafür die richtigen Antworten liefert.',
+    intro: [
+      'KI-Suchmaschinen lesen Websites anders als Menschen: Sie suchen klare Fakten, eindeutige Zusammenhänge und direkte Antworten. Wer was macht, wo, für wen – und warum man ihm vertrauen kann.',
+      'GEO (Generative Engine Optimization) baut auf guter SEO auf und ergänzt sie: mit Inhalten, die Fragen direkt beantworten, mit strukturierten Daten und mit technischen Einstellungen, die KI-Crawlern den Zugang erlauben. Wichtig: Wie KI-Systeme Quellen auswählen, ist nicht vollständig öffentlich – niemand kann eine Nennung garantieren.',
+    ],
+    deliverables: [
+      ['Antwort-orientierte Inhalte', 'Klare Fakten und FAQ, die typische Kundenfragen direkt beantworten.'],
+      ['Strukturierte Daten', 'Schema.org-Angaben zu Firma, Person, Leistungen und Standort.'],
+      ['Zugang für KI-Crawler', 'robots.txt und Server-Einstellungen so, dass gewünschte KI-Dienste deine Seite lesen dürfen.'],
+      ['llms.txt', 'Eine kompakte Zusammenfassung deiner Website speziell für KI-Systeme.'],
+      ['Einheitliche Firmendaten', 'Name, Adresse und Telefon überall gleich – auf der Website und in Verzeichnissen.'],
+      ['Regelmäßiger Check', 'Auf Wunsch prüfe ich, wie KI-Assistenten deinen Betrieb aktuell beschreiben.'],
+    ],
+    fit: [
+      ['Zukunftsorientierte Betriebe', 'Du willst nicht warten, bis die Konkurrenz in KI-Antworten auftaucht.'],
+      ['Erklärungsbedürftige Leistungen', 'Wenn Kunden vor dem Kauf viele Fragen haben, liefern gute Antworten Vertrauen.'],
+      ['Bestehende Websites', 'GEO lässt sich auch auf einer bestehenden Website nachrüsten.'],
+    ],
+    faq: [
+      ['Was ist der Unterschied zwischen SEO und GEO?', 'SEO optimiert für klassische Suchergebnisse wie die Google-Trefferliste. GEO optimiert dafür, dass KI-Systeme wie ChatGPT, Google KI-Übersichten oder Perplexity deine Inhalte verstehen, zusammenfassen und als Quelle nennen können. GEO baut auf guter SEO auf.'],
+      ['Werde ich dann von ChatGPT empfohlen?', 'Das kann niemand garantieren – die Auswahl treffen die KI-Anbieter selbst. GEO verbessert aber die Voraussetzungen deutlich: Deine Website wird lesbar, eindeutig und zitierfähig.'],
+      ['Kann ich KI-Crawler auch aussperren?', 'Ja. Wir entscheiden gemeinsam, welche KI-Dienste deine Website lesen dürfen. Das lässt sich in der robots.txt und bei Cloudflare gezielt einstellen.'],
+    ],
+  },
+  {
+    slug: 'website-betreuung',
+    short: 'Betreuung',
+    name: 'Website-Betreuung',
+    formValue: 'Website-Betreuung',
+    kicker: 'Wartung & Betreuung',
+    teaser: 'Updates, Sicherheit, kleine Änderungen und ein persönlicher Ansprechpartner – damit deine Website auch nach dem Start zuverlässig läuft.',
+    title: 'Website-Betreuung & Wartung in Tirol | Huber Webdesign',
+    description: 'Website-Betreuung aus Tirol: Updates, Sicherheit, Backups, Inhaltsänderungen und persönlicher Ansprechpartner für deine Unternehmenswebsite.',
+    h1: 'Online gehen ist<br>erst der <em>Anfang.</em>',
+    lead: 'Eine Website braucht Pflege: neue Inhalte, technische Updates, ein Auge auf Sicherheit und Ladezeit. Mit der Betreuung hast du dafür einen festen Ansprechpartner in Tirol.',
+    intro: [
+      'Öffnungszeiten ändern sich, ein neues Projekt soll online, ein Mitarbeiter kommt dazu – und plötzlich bleibt die Website liegen. Mit der Betreuung schickst du mir einfach eine Nachricht, und ich kümmere mich darum.',
+      'Gleichzeitig behalte ich Technik und Sicherheit im Blick, damit deine Website schnell und zuverlässig bleibt. Umfang und Kosten vereinbaren wir transparent vorab.',
+    ],
+    deliverables: [
+      ['Inhaltliche Änderungen', 'Texte, Bilder, Öffnungszeiten, neue Seiten – per Mail oder Anruf.'],
+      ['Technische Updates', 'Damit alles sicher und aktuell bleibt.'],
+      ['Backups', 'Regelmäßige Sicherungen deiner Website.'],
+      ['Überwachung', 'Erreichbarkeit, Ladezeit und Formulare im Blick behalten.'],
+      ['SEO-Pflege', 'Kleine Verbesserungen, damit du sichtbar bleibst.'],
+      ['Persönlicher Ansprechpartner', 'Kein Ticketsystem, sondern direkt Christoph.'],
+    ],
+    fit: [
+      ['Wenig Zeit', 'Du willst dich um deinen Betrieb kümmern, nicht um Technik.'],
+      ['Regelmäßige Neuigkeiten', 'Projekte, Angebote oder Termine sollen aktuell sein.'],
+      ['Bestehende Websites', 'Auch Websites, die nicht von mir erstellt wurden, kann ich nach einer Prüfung übernehmen.'],
+    ],
+    faq: [
+      ['Betreust du auch Websites, die du nicht selbst gebaut hast?', 'Grundsätzlich ja. Ich schaue mir die Website vorher an und sage dir ehrlich, ob eine Betreuung sinnvoll ist oder ob sich ein Relaunch mehr lohnt.'],
+      ['Wie schnell werden Änderungen umgesetzt?', 'Das vereinbaren wir im Betreuungsumfang. Kleine Änderungen sind in der Regel rasch erledigt.'],
+      ['Gibt es eine Mindestlaufzeit?', 'Das legen wir gemeinsam fest. Ziel ist ein faires Modell, das zu deinem Bedarf passt.'],
+    ],
+  },
+];
+
+export const FAQ_HOME = [
+  ['Was kostet eine Website?', 'Das hängt vom Umfang, den gewünschten Funktionen und deiner Unterstützung bei Texten und Bildern ab. Nach einem kostenlosen Erstgespräch erhältst du ein individuelles, schriftliches Angebot.'],
+  ['Wie lange dauert die Erstellung?', 'Der Zeitrahmen hängt vom Projektumfang und davon ab, wann Inhalte wie Texte und Fotos vorliegen. Vor dem Start vereinbaren wir einen realistischen Ablauf.'],
+  ['Ist meine Website auch am Handy gut bedienbar?', 'Ja. Responsive Gestaltung ist von Anfang an Teil der Umsetzung – für Smartphones, Tablets und große Bildschirme.'],
+  ['Was ist GEO?', 'GEO (Generative Engine Optimization) bedeutet, eine Website so aufzubereiten, dass KI-Suchmaschinen wie ChatGPT, Perplexity oder die KI-Übersichten von Google sie verstehen und als Quelle nutzen können.'],
+  ['Arbeitest du nur in Tirol?', 'Mein Sitz ist in Breitenbach am Inn. Ich arbeite gerne persönlich mit Betrieben in Tirol – etwa im Bezirk Kufstein, Schwaz und Innsbruck – und per Telefon oder Videocall mit Kunden in ganz Österreich.'],
+  ['Kann ich meine bestehende Website überarbeiten lassen?', 'Ja. Im Rahmen eines Relaunchs schauen wir gemeinsam, welche Inhalte sinnvoll sind und wie sich dein bestehender Auftritt verbessern lässt.'],
+];
